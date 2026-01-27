@@ -260,7 +260,7 @@ button{
 .main-order{
     padding: 72px 0;
     background-color: #2e2f42;
-    width: 100%;
+    max-width: 320px;
     background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url('../images/bg-main-mobile-1x.jpg');
     background-position: center;
     background-size: cover;
@@ -323,6 +323,7 @@ button{
 @media screen and (min-width: 768px){
 
     .main-order{
+        max-width: 768px;
         padding: 112px 0;
 
     }
@@ -343,6 +344,7 @@ button{
 
      .main-order{
         padding: 188px 0;
+        max-width: 1440px;
     }
 
     .main-order-title{
@@ -713,15 +715,15 @@ transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
     width: 100%;
     position: relative;
 
+    box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+
     transition: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .main-portfolio-card{
     padding: 32px 16px;
-    border-left: 1px solid #e7e9fc;
-        border-right: 1px solid #e7e9fc;
-        border-bottom: 1px solid #e7e9fc;
-
+    border: 1px solid #e7e9fc;
+    border-top: none;
 }
 
 
@@ -761,8 +763,10 @@ transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
     }
 
     .main-portfolio-item{
+        box-shadow: none;
         width: calc((100% - 48px) / 3);
     }
+
 
     .main-portfolio{
         padding: 120px 0;
@@ -774,9 +778,6 @@ transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
         row-gap: 48px;
     }
 
-    .main-portfolio-item{
-        width: calc((100% - 48px) / 3);
-    }
 
 }
 
@@ -1041,7 +1042,7 @@ cursor: pointer;
         flex-basis: auto;
         max-width: 453px;
         width: 100%;
-        margin-left: 80px;
+        margin-left: auto;
     align-items: flex-start;
     }
 
@@ -1476,7 +1477,7 @@ color: #2e2f42;
 font-size: 20px;
 line-height: 1.2;
 letter-spacing: 0.02em;
-color: #434455;
+color: #4d5ae5;
 }
 
 .mobile-contacts-mail {
@@ -1524,7 +1525,7 @@ color: #434455;
 
 /* ------------------------------HERO-BG-Retina-------------------------*/
 
-@mobile (min-resolution: 2dppx){
+@mobile screen and (min-resolution: 2dppx){
     .main-order{
         background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url('../images/bg-main-mobile-2x.jpg');
     }
